@@ -1,0 +1,24 @@
+{
+  "name": "@atelier/server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts",
+    "typecheck": "tsc -p .",
+    "test": "tsx --test src/**/*.test.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.14.0",
+    "@atelier/shared": "*",
+    "@hono/node-server": "2.1.11",
+    "dotenv": "16.4.7",
+    "hono": "4.13.22",
+    "openai": "7.64.0",
+    "zod": "4.1.12"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.2",
+    "tsx": "4.19.2"
+  }
+}

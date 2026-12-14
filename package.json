@@ -1,0 +1,16 @@
+{
+  "name": "atelier-de-poche",
+  "private": true,
+  "type": "module",
+  "workspaces": ["packages/*", "apps/*"],
+  "scripts": {
+    "dev": "concurrently -k -n server,web -c blue,green \"npm:dev -w @atelier/server\" \"npm:dev -w @atelier/web\"",
+    "build": "npm run build -w @atelier/web",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm test -w @atelier/server"
+  },
+  "devDependencies": {
+    "concurrently": "9.1.2",
+    "typescript": "5.6.3"
+  }
+}
